@@ -114,3 +114,27 @@ button {
     flex-direction: column;
     gap: 6px;
 }
+
+.quote-section {
+    background-color: #E5E7EB;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.quote {
+    font-size: 36px;
+    font-weight: 300;
+    color: #1F2937;
+    width: 800px;
+    
+}
+
+.author {
+    color: #1F2937;
+    font-weight: bold;
+    font-size: 20px;
+    align-self: self-end;
+    margin-right: 300px;
+}
